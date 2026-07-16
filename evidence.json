@@ -1,0 +1,8 @@
+{
+  "claim_type": "public_post",
+  "public_url": "https://gist.github.com/kadocay/ddd0fe8761271c7a16dd5fc8416cd014",
+  "runx_link_found": true,
+  "summary": "A public GitHub Gist explaining why runx matters for portable agent skills, covering skill portability, governed execution, overlay system, and harness testing. The post targets developers interested in agent tooling and explains the real value runx provides to the AI agent ecosystem.",
+  "audience": "Developers and AI practitioners interested in agent tooling, skill portability, and governed execution",
+  "why_allowed": "GitHub Gists are public by default and allow linking to open-source projects. This is authentic technical discussion, not spam."
+}
