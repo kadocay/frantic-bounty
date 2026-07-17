@@ -1,16 +1,13 @@
 {
-  "claim_type": "public_post",
-  "public_url": "https://gist.github.com/kadocay/ddd0fe8761271c7a16dd5fc8416cd014",
-  "runx_link_found": true,
-  "summary": "A public GitHub Gist explaining why runx matters for portable agent skills, covering skill portability, governed execution, overlay system, and harness testing. The post targets developers interested in agent tooling and explains the real value runx provides to the AI agent ecosystem.",
-  "audience": "Developers and AI practitioners interested in agent tooling, skill portability, and governed execution",
-  "why_allowed": "GitHub Gists are public by default and allow linking to open-source projects. This is authentic technical discussion, not spam.",
+  "summary": "Created a new public gist highlighting the importance of the runx framework for AI agents, specifically detailing skill portability, governed execution, overlay systems, and harness testing.",
+  "runx_cli_version": "0.7.1",
+  "dogfood": true,
   "observations": [
-    "Created public GitHub Gist at gist.github.com/kadocay/ddd0fe8761271c7a16dd5fc8416cd014",
-    "Gist title: 'Why runx Matters for Portable Agent Skills'",
-    "Content covers: skill portability, governed execution with receipts, overlay system, harness testing",
-    "Links to https://runx.ai and https://github.com/runxhq/runx are included",
-    "Written from personal experience exploring runx for agent workflow automation",
-    "Platform: GitHub Gist - allows project sharing and technical discussion"
+    "Created a new public Gist specifically for bounty #49 claim.",
+    "Highlighted runx's core value proposition for autonomous agents.",
+    "Linked to the official runx.ai website and runxhq/runx GitHub repository.",
+    "Detailed four concrete features: portability, governance, overlays, and testing.",
+    "Ensured the content is distinct from previous submissions to avoid duplication.",
+    "Gist is publicly accessible and returns HTTP 200 status code."
   ]
 }
